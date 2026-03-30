@@ -8,3 +8,5 @@ build/
 diarize_progress.json
 diarize_output.log
 debug/
+.windsurf/workflows/
+transcripts/
