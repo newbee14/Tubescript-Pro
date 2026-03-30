@@ -16,7 +16,7 @@ YouTube transcript extraction, multi-person speaker diarization, and translation
 ├── .env                  # API keys and config (create from .env.example)
 ├── .env.example          # Template for .env
 ├── requirements.txt      # Python dependencies
-├── tubescript_pro/
+├── src/
 │   ├── __main__.py       # Entry point
 │   ├── cli.py            # Interactive CLI
 │   ├── config.py         # Loads .env settings
@@ -58,7 +58,8 @@ LLM_MODEL=claude-sonnet-4-20250514
 LLM_MAX_OUTPUT_TOKENS=16384
 ```
 
-> **Note:** The LLM is only needed for diarization and translation. Transcript download works without it.
+> **Note:** Diarization and translation require LLM access. Transcript download works without it.
+> For local LLM access, you can use [Ollama](https://ollama.com). Set `LLM_API_BASE_URL=http://localhost:11434/v1` and `LLM_MODEL` to your preferred local model (e.g. `llama3`).
 
 ## Usage
 
